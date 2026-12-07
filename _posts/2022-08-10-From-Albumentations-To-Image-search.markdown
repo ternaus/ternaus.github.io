@@ -9,6 +9,8 @@ header:
     og_image: https://habrastorage.org/webt/v9/tx/kt/v9txktskofqdmkgamde_wg-1pwk.jpeg
 
 ---
+> **Update, December 2026:** development moved to [AlbumentationsX](https://github.com/albumentations-team/AlbumentationsX) (AGPL-3.0 or commercial license), and the original repository is archived. Current documentation: [albumentations.ai](https://albumentations.ai/docs/).
+
 ![](https://habrastorage.org/webt/v9/tx/kt/v9txktskofqdmkgamde_wg-1pwk.jpeg)
 
 I wrote a [Web App](https://www.ternaus.com/) that performs Image search on the [Open Images dataset (1.7M images)](https://storage.googleapis.com/openimages/web/index.html).

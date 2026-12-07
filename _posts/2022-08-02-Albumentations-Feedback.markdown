@@ -9,6 +9,8 @@ header:
     og_image: https://miro.medium.com/max/1050/1*sJ_oNCiFvTV0GxN2vFQrOg.jpeg
 
 ---
+> **Update, December 2026:** development moved to [AlbumentationsX](https://github.com/albumentations-team/AlbumentationsX) (AGPL-3.0 or commercial license), and the original repository is archived. Current documentation: [albumentations.ai](https://albumentations.ai/docs/).
+
 ![](https://miro.medium.com/max/1050/1*sJ_oNCiFvTV0GxN2vFQrOg.jpeg)
 
 **Warning**: This text is dry, and its primary purpose is logging. It would be mainly helpful to those who already use the library.
@@ -129,7 +131,7 @@ Augmentations depend not only on the dataset and task but also on the model. The
 Augmentations add to the accuracy and generalization ability of the model. The smaller the dataset — the more value they add. The problem is that it is unclear beforehand how much value will be added if any.
 Returning to the library, we have good documentation and functionality, but much could be done.
 
-If you want to contribute to Open Source and have never done it before — you are welcome. [We have a lot of simple tasks for you](https://github.com/albumentations-team/albumentations/issues) :)
+If you want to contribute to Open Source and have never done it before — you are welcome. [We have a lot of simple tasks for you](https://github.com/albumentations-team/AlbumentationsX/issues) :)
 
 In general, we would like someone to work full-time on the project, but it looks like we need to set up a donation system. It seems like with the current traction, we may succeed in this :)
 

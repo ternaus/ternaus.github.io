@@ -10,6 +10,8 @@ header:
     caption: Image source - https://www.newsbreak.com/news/1480496874024/elon-musk-revealed-his-favorite-film-of-2019-was-parasite
     og_image: https://miro.medium.com/max/1750/1*lHMua9ruClZwHR8O0fyO7A.jpeg
 ---
+> **Update, December 2026:** development moved to [AlbumentationsX](https://github.com/albumentations-team/AlbumentationsX) (AGPL-3.0 or commercial license), and the original repository is archived. Current documentation: [albumentations.ai](https://albumentations.ai/docs/).
+
 ![](https://miro.medium.com/max/1750/1*lHMua9ruClZwHR8O0fyO7A.jpeg)
 
 This article was originally posted at [Medium](https://towardsdatascience.com/multi-target-in-albumentations-16a777e9006e).
@@ -43,7 +45,7 @@ Possible use cases:
 * [Selim Seferbekov](https://www.kaggle.com/selimsef), the winner of the $1,000,000 [Deepfake Challenge](https://www.kaggle.com/c/deepfake-detection-challenge), used albumentations in his solution.
 * The library is part of the [PyTorch ecosystem](https://pytorch.org/ecosystem/) and the Nvidia Inception program.
 * 5800+ stars at the [GitHub](https://github.com/albumentations-team/albumentations).
-* [80+ citations](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13927538846757401282) in scientific papers. The library was mentioned in [three books](https://albumentations.ai/docs/external_resources/books/).
+* [80+ citations](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13927538846757401282) in scientific papers. The library was mentioned in three books.
 
 For the past three years, we worked on functionality and optimized for the performance.
 

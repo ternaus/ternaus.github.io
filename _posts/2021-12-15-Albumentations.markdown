@@ -8,6 +8,8 @@ header:
     og_image: https://habrastorage.org/r/w1560/getpro/habr/upload_files/d87/5b7/f99/d875b7f99b9e7bf4743705cc467a2643.jpeg
 
 ---
+> **Update, December 2026:** development moved to [AlbumentationsX](https://github.com/albumentations-team/AlbumentationsX) (AGPL-3.0 or commercial license), and the original repository is archived. Current documentation: [albumentations.ai](https://albumentations.ai/docs/).
+
 {% include toc title="Table of Contents" %}
 
 I would like to talk about  Albumentations, an open-source library for image Augmentations. An explanation of how it was born and evolved over time. The text's primary purpose is to depict its creation, as I would like to have a story to enjoy in 20 years. 
@@ -124,7 +126,7 @@ During the summer of 2018 we:
 * Improved test coverage
 * Added linters, formatters, improved Docstrings and Readme
 
-We added several [Jupyter notebooks with examples](https://albumentations.ai/docs/examples/) on how to use the library. We also added an [example of how to move from Torchvision to Albumentations](https://albumentations.ai/docs/examples/migrating_from_torchvision_to_albumentations/) in a few lines of code.
+We added several [Jupyter notebooks with examples](https://albumentations.ai/docs/examples/) on how to use the library. We also added an [example of how to move from Torchvision to Albumentations](https://albumentations.ai/docs/examples/migrating-from-torchvision-to-albumentations/) in a few lines of code.
 
 **November 28, 2018**, Alexander added "multi-target" functionality. It allowed applying the same transform to a set of images, masks, and bounding boxes. We added a [jupyter notebook](https://albumentations.ai/docs/examples/example_multi_target/), and later, in 2020, I wrote a separate [blog post](https://medium.com/pytorch/multi-target-in-albumentations-16a777e9006e) on the topic.
 
@@ -333,7 +335,7 @@ This summer, I visited Kyiv. One night one female Data Scientist and I went out 
 In the end, I would like to thank the core team and all the contributors. Open source is a bizarre beast. It takes a lot of time to befriend it :)
 
 If you get to this part, I would like to ask for a favor:
-* If you use the library at work, could you please ask your manager to add the company's logo to our website? If yes - you just need to follow this [link](https://github.com/albumentations-team/albumentations/issues/new?assignees=&labels=Company&template=add-a-company-as-a-user-of-albumentations.yaml&title=%5BCompany%5D+%3CPut+a+company+name+here%3E) and fill the form.
+* If you use the library at work, could you please ask your manager to add the company's logo to our website? If yes - write to vladimir@albumentations.ai.
 * If you use Albumentations in your scientific projects, it would be great to cite our [paper](https://www.mdpi.com/2078-2489/11/2/125).
 * Pull requests are greatly appreciated if you found a bug or have ideas on improving the library.
-* And of course - if you did not give a star to the [repository](https://github.com/albumentations-team/albumentations), it is time to do this :)
+* And of course - if you did not give a star to the [repository](https://github.com/albumentations-team/AlbumentationsX), it is time to do this :)
