@@ -30,7 +30,7 @@ My title is Sr. Software Engineer. I have to develop fast and robust machine lea
 
 In addition to my main projects, I help with other initiatives where my skill set can bring value.
 
-Last year my [experience in machine learning competitions](http://ternaus.blog/interview/2018/08/30/ama.html) became useful. Lyft wanted to organize the challenge at Kaggle, and I helped to [make this happen](https://www.kaggle.com/c/3d-object-detection-for-autonomous-vehicles/discussion/133895). This year we have another one, and, again, I am one of the organizers.
+Last year my [experience in machine learning competitions](https://ternaus.github.io/interview/2018/08/30/ama.html) became useful. Lyft wanted to organize the challenge at Kaggle, and I helped to [make this happen](https://www.kaggle.com/c/3d-object-detection-for-autonomous-vehicles/discussion/133895). This year we have another one, and, again, I am one of the organizers.
 
 ## Q: How did your journey in machine learning begin?  Your fascination with algorithms. How did it all start?
 
@@ -141,7 +141,7 @@ AMD Ryzen Threadripper 3970x
 128Gb Ram
 20 Tb+ of various SSD and HDD drives
 
-It is good enough for prototyping, and when I need something beefier, I use AWS or GCP. Both work well. Sometimes I try smaller hostings; for example, I had a [positive experience with the Hostkey](http://ternaus.blog/review/2020/04/08/More-hardware-to-kagglers.html).
+It is good enough for prototyping, and when I need something beefier, I use AWS or GCP. Both work well. Sometimes I try smaller hostings; for example, I had a [positive experience with the Hostkey](https://ternaus.github.io/review/2020/04/08/More-hardware-to-kagglers.html).
 
 Recently I had a conversation with the CEO of [Q blocks](https://www.qblocks.cloud/). They have the initiative to give free compute to active Kagglers. Feel free to reach them out.
 
@@ -174,7 +174,7 @@ To write good code, you need first to write 100500 lines of the bad code. ML is 
 
 Machine learning competitions are an excellent place to develop your machine learning muscles. At the beginning of my ML journey, I jumped on every competition that came along. It was a brilliant decision.
 
-It is also essential to be a good programmer. The better your code is, the more productive you are. The best way is to join the company with high code standards and learn from your colleagues. But if you are still in ace media, you may follow advice from my article [Nine Simple Steps For A Better-looking Python Code](http://ternaus.blog/tutorial/2020/04/09/Nine-simple-steps-for-better-looking-python-code.html). It could be an excellent first step.
+It is also essential to be a good programmer. The better your code is, the more productive you are. The best way is to join the company with high code standards and learn from your colleagues. But if you are still in ace media, you may follow advice from my article [Nine Simple Steps For A Better-looking Python Code](https://ternaus.github.io/tutorial/2020/04/09/Nine-simple-steps-for-better-looking-python-code.html). It could be an excellent first step.
 
 ## Q: Any additional tips for the beginners? Book/blog recommendations etc
 
