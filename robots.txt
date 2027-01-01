@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Crawlers read robots.txt only at the root of the host, so project sites are listed here too.
+Sitemap: https://ternaus.github.io/sitemap.xml
+Sitemap: https://ternaus.github.io/js-tools/sitemap.xml

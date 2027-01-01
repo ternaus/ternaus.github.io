@@ -40,7 +40,7 @@ disqus: ternausX
 google_analytics: UA-83593675-1
 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ternaus.blog" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://ternaus.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: viglovikov
 github_username:  ternaus
 linkedin_username: iglovikov
@@ -53,6 +53,7 @@ remote_theme: "mmistakes/minimal-mistakes@4.20.1"
 plugins:
   - jekyll-feed
   - jekyll-include-cache
+  - jekyll-sitemap
 
 disable_disk_cache: True
 
@@ -172,10 +173,10 @@ footer:
   links:
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/mmistakes"
+      url: "https://twitter.com/viglovikov"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/mmistakes"
+      url: "https://github.com/ternaus"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/mmistakes"
+      url: "https://instagram.com/ternaus"

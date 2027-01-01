@@ -65,7 +65,7 @@ The bottleneck in the Amazon Challenge was the CPU, while GPU utilization was fa
 
 All team members, including [Alexander Buslaev](https://www.linkedin.com/in/al-buslaev/), started building custom augmentation pipelines, trying to make them flexible but fast.
 
-Four months later, in **fall 2017**, I left a job at TrueAccord, accepted an offer from Lyft ([blog post on how I was searching for the job](https://ternaus.blog/career/2020/01/08/How-I-Found-my-current-job.html)), and took a break.
+Four months later, in **fall 2017**, I left a job at TrueAccord, accepted an offer from Lyft ([blog post on how I was searching for the job](https://ternaus.github.io/career/2020/01/08/How-I-Found-my-current-job.html)), and took a break.
 
 At the same time, Kaggle hosted [Carvana Image Masking Challenge](https://www.kaggle.com/c/carvana-image-masking-challenge). The task was binary segmentation. I used the pipeline from a previous competition and got to the top 10 on the public leaderboard.  Another team from the top 10: [Alexander Buslaev](https://www.linkedin.com/in/al-buslaev/) and [Artem Sanakoyeu](https://www.linkedin.com/in/sanakoev/), proposed to join the efforts. We merged and finished first, by luck beating the legendary anonymous [Bestfitting](https://www.kaggle.com/bestfitting) by 0.000001. ([blog post with the solution](https://medium.com/kaggle-blog/carvana-image-masking-challenge-1st-place-winners-interview-78fcc5c887a8)).
 

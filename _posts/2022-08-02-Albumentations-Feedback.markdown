@@ -29,7 +29,7 @@ There are two ways to address this:
 
 In practice, you use both methods.
 
-We have worked on the library for more than four years. Last year I wrote a long post on how the library was born and how we promoted it. [ [The birth of Albumentations](https://ternaus.blog/story/2021/12/15/Albumentations.html) ]
+We have worked on the library for more than four years. Last year I wrote a long post on how the library was born and how we promoted it. [ [The birth of Albumentations](https://ternaus.github.io/story/2021/12/15/Albumentations.html) ]
 
 Current traction:
 * [Five million downloads in total](https://pepy.tech/project/albumentations).

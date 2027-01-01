@@ -55,7 +55,7 @@ In my free time, I participate in developing the [Albumentations.AI](https://alb
 
 Albumentations is an open-source library for image augmentations.
 
-For more details on how the library was born and evolved, feel free to check — [The Birth Of Albumentations](https://ternaus.blog/story/2021/12/15/Albumentations.html).
+For more details on how the library was born and evolved, feel free to check — [The Birth Of Albumentations](https://ternaus.github.io/story/2021/12/15/Albumentations.html).
 
 At some point, we had five members in the Core Team.
 
@@ -88,7 +88,7 @@ We needed someone to pick the work up.
 
 **First idea**: we were thinking of finding a motivated ML Engineer who will work on the project as we did at the beginning. The problem is that motivation comes and goes, and we would need someone new at some point.
 
-**Second idea**: Add a new person to the Core Team. As I wrote in [The Birth Of Albumentations](https://ternaus.blog/story/2021/12/15/Albumentations.html), we invited to the Core Team people who actively contributed to the project with high-quality Pull Requests. We contacted one such person, but he was busy working on his Open Source project.
+**Second idea**: Add a new person to the Core Team. As I wrote in [The Birth Of Albumentations](https://ternaus.github.io/story/2021/12/15/Albumentations.html), we invited to the Core Team people who actively contributed to the project with high-quality Pull Requests. We contacted one such person, but he was busy working on his Open Source project.
 
 **Third idea**: Find $5000 per month, and hire a person to work on a project full time.
 

@@ -13,7 +13,7 @@ header:
 
 {% include toc title="Table of Contents" %}
 
-I participated in machine learning (ML) competitions at [Kaggle and other platforms](http://ternaus.blog/interview/2018/08/30/ama.html)
+I participated in machine learning (ML) competitions at [Kaggle and other platforms](https://ternaus.github.io/interview/2018/08/30/ama.html)
 to build machine learning muscles. I was [19th in the global rating](https://www.kaggle.com/rankings?group=competitions), got [Kaggle Grandmaster](https://www.kaggle.com/iglovikov) title.
 
 Every ML challenge ended with new knowledge, code, and model weights.
@@ -61,7 +61,7 @@ You can improve the readability of your python code by adding syntax formatters 
 
 It is not hard and not time-consuming. Checkers and formatters will not transform bad code into good, but the readability will go up. Think about fixing syntax as about basic hygiene. It is like brushing your teeth, but for the code.
 
-I wrote a blog post on the topic called [Nine Simple Steps for Better Looking python code](http://ternaus.blog/tutorial/2020/04/09/Nine-simple-steps-for-better-looking-python-code.html). Feel free to check it out.
+I wrote a blog post on the topic called [Nine Simple Steps for Better Looking python code](https://ternaus.github.io/tutorial/2020/04/09/Nine-simple-steps-for-better-looking-python-code.html). Feel free to check it out.
 
 ### Step 1: configuration files
 Add these files to the root of your repository.
@@ -413,7 +413,7 @@ Many people undervalue their work. They assume that if they know how to do somet
 
 Your article will help other people and improve your career opportunities.
 
-I work at Lyft, Level5, and apply Deep Learning techniques to self-driving problems. Before Lyft, I worked at the debt collection agency TrueAccord. You can read about my job search in the blog post: "[Shifting Careers to Autonomous Vehicles](https://ternaus.blog/career/2020/01/08/How-I-Found-my-current-job.html)."
+I work at Lyft, Level5, and apply Deep Learning techniques to self-driving problems. Before Lyft, I worked at the debt collection agency TrueAccord. You can read about my job search in the blog post: "[Shifting Careers to Autonomous Vehicles](https://ternaus.github.io/career/2020/01/08/How-I-Found-my-current-job.html)."
 
 One of the reasons I was able to do this career shift is because I shared my knowledge in blog posts and meetups. This attracted the attention of recruiters and hiring managers.
 
@@ -428,7 +428,7 @@ If you read till this moment and found this article useful, you can say "Thank y
 
 Example:
 * Challenge: [IEEE's Signal Processing Society - Camera Model Identification](https://www.kaggle.com/c/sp-society-camera-model-identification)
-* Blog post: [Forensic Deep Learning: Kaggle Camera Model Identification Challenge](http://ternaus.blog/machine_learning/2018/12/05/Forensic-Deep-Learning-Kaggle-Camera-Model-Identification-Challenge.html)
+* Blog post: [Forensic Deep Learning: Kaggle Camera Model Identification Challenge](https://ternaus.github.io/machine_learning/2018/12/05/Forensic-Deep-Learning-Kaggle-Camera-Model-Identification-Challenge.html)
 
 
 ## IX: Days. Write a paper that describes your solution to the machine learning competition.

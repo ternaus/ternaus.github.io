@@ -27,7 +27,7 @@ Typically, I practice "pain-driven prioritization," i.e., when I feel confused a
 
 You can read the following books in any order you like, but you may consider my "pain-driven" approach as well.
 
-If you are a product manager, I would recommend checking [the list of the books](https://ternaus.blog/books/2021/03/17/PM-track.html) by Adam Eldarov - chief product officer at YouDo. His list is excellent, although I have read only 10 books from there so far :)
+If you are a product manager, I would recommend checking [the list of the books](https://ternaus.github.io/books/2021/03/17/PM-track.html) by Adam Eldarov - chief product officer at YouDo. His list is excellent, although I have read only 10 books from there so far :)
 
 It is not the complete list; it is the list that I have read so far and found insightful. There is probably another one for every book in it that talks about the same topic but much better. If you know such a better book - let me know :)
 
